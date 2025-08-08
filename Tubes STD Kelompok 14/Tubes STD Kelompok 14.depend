@@ -1,0 +1,13 @@
+# depslib dependency file v1.0
+1735271520 source:c:\users\ren\documents\.document penting\tubes\std\tubes std kelompok 14\main.cpp
+	<iostream>
+	"adt.h"
+
+1735271550 c:\users\ren\documents\.document penting\tubes\std\tubes std kelompok 14\adt.h
+	<iostream>
+	<string>
+
+1735271584 source:c:\users\ren\documents\.document penting\tubes\std\tubes std kelompok 14\source.cpp
+	<iostream>
+	"adt.h"
+
